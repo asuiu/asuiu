@@ -27,6 +27,12 @@ I write and maintain open-source Python libraries, downloaded about 2 million ti
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+1. 🗣 Commented on [#5234](https://github.com/meta/zstd/pull/5234#issuecomment-7993290173) in [meta/zstd](https://github.com/meta/zstd)
+2. 💪 Opened PR [#5234](https://github.com/meta/zstd/pull/5234) in [meta/zstd](https://github.com/meta/zstd)
+3. 🎉 Merged PR [#7](https://github.com/asuiu/tsx/pull/7) in [asuiu/tsx](https://github.com/asuiu/tsx)
+4. 💪 Opened PR [#7](https://github.com/asuiu/tsx/pull/7) in [asuiu/tsx](https://github.com/asuiu/tsx)
+5. 🎉 Merged PR [#6](https://github.com/asuiu/tsx/pull/6) in [asuiu/tsx](https://github.com/asuiu/tsx)
+6. 💪 Opened PR [#6](https://github.com/asuiu/tsx/pull/6) in [asuiu/tsx](https://github.com/asuiu/tsx)
 <!--END_SECTION:activity-->
 
 ## GitHub Stats
