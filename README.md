@@ -26,11 +26,11 @@ I write and maintain open-source Python libraries, downloaded about 2 million ti
 
 ### Java (Maven Central)
 
-| Artifact | Role | Description |
-| -------- | ---- | ----------- |
-| [com.esamtrade:zstd](https://github.com/eSAMTrade/zstd-java) | maintainer | Java bindings for Zstandard, including the seekable format |
-| [com.esamtrade:bucketbase](https://github.com/eSAMTrade/bucketbase) | maintainer | Object storage abstraction for S3-compatible services |
-| [com.esamtrade:aicodesign](https://github.com/eSAMTrade/aicodesign) | maintainer | Provenance and review tracking for AI-generated code |
+| Artifact | Role | Description | Maven Central |
+| -------- | ---- | ----------- | ------------- |
+| [com.esamtrade:zstd](https://github.com/eSAMTrade/zstd-java) | maintainer | Java bindings for Zstandard, including the seekable format | [Maven Central](https://central.sonatype.com/artifact/com.esamtrade/zstd) |
+| [com.esamtrade:bucketbase](https://github.com/eSAMTrade/bucketbase) | maintainer | Object storage abstraction for S3-compatible services | [Maven Central](https://central.sonatype.com/artifact/com.esamtrade/bucketbase) |
+| [com.esamtrade:aicodesign](https://github.com/eSAMTrade/aicodesign) | maintainer | Provenance and review tracking for AI-generated code | [Maven Central](https://central.sonatype.com/artifact/com.esamtrade/aicodesign) |
 
 ## Recent Activity
 
