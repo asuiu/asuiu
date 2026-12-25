@@ -1,0 +1,34 @@
+# Andrei Suiu, living in Romania 🇷🇴
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://ro.linkedin.com/in/andrei-suiu-12b66647)
+[![GitHub](https://img.shields.io/badge/-asuiu-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/asuiu)
+[![PyPI](https://img.shields.io/badge/-PyPI-0073b7?style=flat-square&logo=python&logoColor=white)](https://pypi.org/search/?q=%22Andrei+Suiu%22)
+
+CTO at HelpVolt and CTO at eSAMTrade. Ex-Amazonian, ex-Bitdefender.
+
+I write and maintain open-source Python libraries, downloaded about 2 million times a month.
+
+| Project | Role | Description | Downloads/mo |
+| ------- | ---- | ----------- | ------------ |
+| [retry2](https://github.com/eSAMTrade/retry) | creator & maintainer | Easy to use retry decorator | ~2M |
+| [throttlex](https://github.com/asuiu/throttlex) | creator & maintainer | Throttling utilities | ~8.2k |
+| [tsx](https://github.com/asuiu/tsx) | creator & maintainer | Timestamp extensions | ~6.1k |
+| [pyxtension](https://github.com/asuiu/pyxtension) | creator & maintainer | Streams, attribute-access JSON and other extensions | ~2.3k |
+| [streamerate](https://github.com/asuiu/streamerate) | creator & maintainer | Java 8 style iterable streams | ~2.1k |
+| [json-composite-encoder](https://github.com/asuiu/json-composite-encoder) | creator & maintainer | Composite JSON encoder | ~1.9k |
+| [aicodesign](https://pypi.org/project/aicodesign/) | creator & maintainer | Provenance and review tracking for AI-generated code | ~1.2k |
+| [bucketbase](https://github.com/eSAMTrade/bucketbase) | creator & maintainer | One API for S3, MinIO, filesystem and in-memory storage | ~960 |
+| [multiminio](https://github.com/asuiu/multiminio) | creator & maintainer | Failover across multiple MinIO instances | ~790 |
+| [sparkorm](https://github.com/asuiu/SparkORM) | creator & maintainer | Schema management and ORM for Apache Spark | ~170 |
+| [keras-generators](https://github.com/asuiu/keras-generators) | creator & maintainer | Batch generators for Keras models | ~140 |
+| [bintablefile](https://github.com/eSAMTrade/bintablefile) | creator & maintainer | Binary file format for tabular data | ~40 |
+| [eslogging](https://github.com/asuiu/eslogging) | creator & maintainer | Elasticsearch log handler | ~30 |
+
+## Recent Activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+## GitHub Stats
+
+![GitHub Stats](github-metrics.svg)

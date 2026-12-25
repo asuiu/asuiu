@@ -1,0 +1,21 @@
+name: Metrics
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "11 11 * * *"
+permissions:
+  contents: write
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: lowlighter/metrics@v3.34
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: github-metrics.svg
+          base: header, activity, community, repositories
+          plugin_languages: yes
+          plugin_isocalendar: yes
+          plugin_achievements: yes
+          plugin_achievements_display: compact
+          plugin_notable: yes
