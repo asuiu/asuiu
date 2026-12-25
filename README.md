@@ -6,7 +6,7 @@
 
 CTO at HelpVolt and CTO at eSAMTrade. Ex-Amazonian, ex-Bitdefender.
 
-I write and maintain open-source Python libraries, downloaded about 2 million times a month.
+I write and maintain open-source Python & Java libraries, downloaded over 2 million times a month.
 
 | Project | Role | Description | Downloads/mo |
 | ------- | ---- | ----------- | ------------ |
